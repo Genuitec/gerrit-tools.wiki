@@ -2,9 +2,9 @@
 
 <table>
 <tr>
-<td><h2>Switch to Gerrit Tools</h2>
-<td><h2>Use Gerrit Workflow</h2>
-<td><h2>Continuously Deliver</h2>
+<td style="width:33%"><h2>Switch to Gerrit Tools</h2>
+<td style="width:33%"><h2>Use Gerrit Workflow</h2>
+<td style="width:33%"><h2>Continuously Deliver</h2>
 <tr>
 <td>Our Webclipse plugin gives you an easy way to improve your experience with Gerrit in Eclipse. Gerrit Tools are always free with Webclipse, so why not try it today? Gerrit Tools are also available in <a href="https://www.genuitec.com/products/myeclipse/download/"> MyEclipse.
 <td>Gerrit Tools assist you in implementing Gerrit workflow with a powerful combination of code review, change separation and automated or manual testing.  Now chances of getting regressions or incomplete features into your stable branch are minimal.
